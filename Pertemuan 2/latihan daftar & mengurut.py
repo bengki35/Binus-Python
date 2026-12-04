@@ -1,0 +1,15 @@
+number1 = int(input("first number: "))
+number2 = int(input("second number: "))
+number3 = int(input("third number: "))
+number4 = int(input("forth number: "))
+number5 = int(input("fifth number: "))
+number = (number1, number2, number3, number4, number5)
+print(number)
+
+sort = sorted (number)
+menurun = sorted (number, reverse= True)
+
+print(sort)
+print(menurun)
+print(max(number))
+print(min(number))
