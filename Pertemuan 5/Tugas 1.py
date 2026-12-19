@@ -42,23 +42,23 @@ while True:
     if Menu == "+":
         nilai1, nilai2 = nilai_input()
         plus = tambah(nilai1, nilai2)
-        print(f"Hasil Tambah: {plus}")
+        print(f"Hasil Tambah {nilai1} + {nilai2} : {plus}")
     elif Menu == "-":
         nilai1, nilai2 = nilai_input()
         min = kurang(nilai1, nilai2)
-        print(f"Hasil Kurang: {min}")
+        print(f"Hasil Kurang {nilai1} - {nilai2} : {min}")
     elif Menu == "/":
         nilai1, nilai2 = nilai_input()
         sub = bagi(nilai1, nilai2)
-        print(f"Hasil bagi: {sub}")
+        print(f"Hasil bagi {nilai1} / {nilai2} : {sub}")
     elif Menu == "*":
         nilai1, nilai2 = nilai_input()
         times = kali(nilai1, nilai2)
-        print(f"Hasil kali: {times}")
+        print(f"Hasil kali {nilai1} * {nilai2} : {times}")
     elif Menu == "%":
         nilai1, nilai2 = nilai_input()
         modu = modulus(nilai1, nilai2)
-        print(f"Hasil modulus: {modu}")
+        print(f"Hasil modulus {nilai1} % {nilai2} : {modu}")
     elif Menu == "stop":
         print("Program selesai")
     else:
